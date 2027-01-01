@@ -1,0 +1,35 @@
+SCOREMASTER V4 ONLINE — SIMPLE SETUP
+
+A) GET THE FOOTBALL DATA TOKEN
+1. Open https://www.football-data.org/client/register
+2. Register and copy your API token.
+3. Do not post the token publicly or in a public GitHub file.
+
+B) PUT THE APP ONLINE
+1. Sign in to GitHub and create a new PUBLIC repository called scoremaster.
+2. Extract SCOREMASTER_V4_ONLINE.zip.
+3. Upload all files INSIDE the SCOREMASTER_V4_ONLINE folder to the root of that GitHub repository.
+   Important: app.py, core.py, football_api.py, train.py, requirements.txt,
+   match_history.csv, scoremaster_v3.joblib and evaluation_report.json must be at the root.
+4. Open https://share.streamlit.io and choose Continue with GitHub.
+5. Choose Create app.
+6. Select your scoremaster repository, branch main, file path app.py.
+7. Click Deploy.
+8. In app settings, open Secrets and add:
+   FOOTBALL_DATA_TOKEN = "YOUR_TOKEN_HERE"
+9. Save and reboot the app.
+
+C) USE IT
+1. Open the deployed app link.
+2. In the sidebar, check competition codes.
+3. Click Fetch latest results.
+4. Click Load upcoming fixtures.
+5. Predict a fixture.
+6. After new results have been added, click Retrain SCOREMASTER on stored results.
+7. Check the new holdout report before trusting the model.
+
+IMPORTANT
+- API coverage depends on your football-data.org plan.
+- Streamlit Community Cloud requires your GitHub sign-in/authorization.
+- Do not put your API token in a public repository.
+- Download a backup of updated match_history.csv after syncing; free cloud app local storage is not permanent.
